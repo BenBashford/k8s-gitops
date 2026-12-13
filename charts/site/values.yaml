@@ -1,0 +1,5 @@
+replicaCount: 1
+image:
+  repository: ghcr.io/benbashford/portfolio-site
+  tag: placeholder
+host: site.localhost

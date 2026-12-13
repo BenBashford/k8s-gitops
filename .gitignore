@@ -1,0 +1,9 @@
+*.tfvars
+*.tfstate*
+./terraform/
+.env
+kubeconfig
+.kube/
+*.kubeconfig
+inventory/*
+inventories/*
