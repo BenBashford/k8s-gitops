@@ -13,8 +13,8 @@ spec:
         app: site
     spec:
       securityContext:
-      seccompProfile:
-        type: RuntimeDefault # Sets Seccomp: 2
+        seccompProfile:
+          type: RuntimeDefault # Sets Seccomp: 2
       containers:
         - name: site
           image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
