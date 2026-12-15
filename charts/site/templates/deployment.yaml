@@ -12,9 +12,14 @@ spec:
       labels:
         app: site
     spec:
+      securityContext:
+        seccompProfile:
+          type: RuntimeDefault # Sets Seccomp: 2
       containers:
         - name: site
           image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          securityContext:
+            allowPrivilegeEscalation: false # Sets NoNewPrivs: 1
           ports:
             - containerPort: 8080
           readinessProbe:
